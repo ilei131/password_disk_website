@@ -1,0 +1,162 @@
+/* Custom styles for Password Disk website */
+
+/* Hero section styling */
+:root {
+  --vp-c-brand: #4f46e5;
+  --vp-c-brand-light: #6366f1;
+  --vp-c-brand-dark: #4338ca;
+}
+
+/* Feature cards */
+.VPFeature {
+  transition: transform 0.3s ease, box-shadow 0.3s ease;
+}
+
+.VPFeature:hover {
+  transform: translateY(-5px);
+  box-shadow: 0 10px 25px -5px rgba(0, 0, 0, 0.1), 0 10px 10px -5px rgba(0, 0, 0, 0.04);
+}
+
+/* Download page styling */
+.download-section {
+  margin-bottom: 2rem;
+  padding: 1.5rem;
+  border-radius: 8px;
+  background-color: var(--vp-c-bg-soft);
+}
+
+.download-section h3 {
+  margin-top: 0;
+  color: var(--vp-c-brand);
+}
+
+.download-links {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 1rem;
+  margin-top: 1rem;
+}
+
+.download-link {
+  display: inline-block;
+  padding: 0.75rem 1.5rem;
+  border-radius: 4px;
+  background-color: var(--vp-c-brand);
+  color: white;
+  text-decoration: none;
+  transition: background-color 0.3s ease;
+}
+
+.download-link:hover {
+  background-color: var(--vp-c-brand-dark);
+}
+
+/* About page styling */
+table {
+  width: 100%;
+  border-collapse: collapse;
+  margin: 1.5rem 0;
+}
+
+table th,
+table td {
+  padding: 0.75rem;
+  text-align: left;
+  border-bottom: 1px solid var(--vp-c-border);
+}
+
+table th {
+  background-color: var(--vp-c-bg-soft);
+  font-weight: 600;
+}
+
+/* Screenshot gallery styling */
+.screenshot-gallery {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+  gap: 2rem;
+  margin: 2rem 0;
+}
+
+.screenshot-item {
+  text-align: center;
+  padding: 1rem;
+  border-radius: 8px;
+  background-color: var(--vp-c-bg-soft);
+  transition: transform 0.3s ease, box-shadow 0.3s ease;
+}
+
+.screenshot-item:hover {
+  transform: translateY(-5px);
+  box-shadow: 0 10px 25px -5px rgba(0, 0, 0, 0.1), 0 10px 10px -5px rgba(0, 0, 0, 0.04);
+}
+
+.screenshot-item img {
+  max-width: 100%;
+  height: auto;
+  border-radius: 4px;
+  margin-bottom: 1rem;
+}
+
+.screenshot-item p {
+  margin: 0;
+  font-weight: 600;
+  color: var(--vp-c-text-1);
+}
+
+/* Android screenshots - 4 columns layout */
+.android-gallery {
+  grid-template-columns: repeat(4, 1fr);
+  gap: 1rem;
+}
+
+/* Architecture diagram styling */
+.architecture-diagram {
+  text-align: center;
+  padding: 2rem;
+  margin: 2rem 0;
+  border-radius: 8px;
+  background-color: var(--vp-c-bg-soft);
+}
+
+.architecture-diagram img {
+  max-width: 100%;
+  height: auto;
+  border-radius: 4px;
+  margin-bottom: 1rem;
+}
+
+.architecture-diagram p {
+  margin: 0;
+  font-weight: 600;
+  color: var(--vp-c-text-1);
+}
+
+/* Responsive adjustments */
+@media (max-width: 768px) {
+  .download-links {
+    flex-direction: column;
+  }
+
+  .download-link {
+    width: 100%;
+    text-align: center;
+  }
+
+  table {
+    font-size: 0.9rem;
+  }
+
+  table th,
+  table td {
+    padding: 0.5rem;
+  }
+
+  .screenshot-gallery {
+    grid-template-columns: 1fr;
+  }
+
+  .android-gallery {
+    grid-template-columns: repeat(2, 1fr);
+  }
+}
